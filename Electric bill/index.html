@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-gray-900 text-white">
+    <h1 class="text-3xl font-bold underline p-4 flex justify-center">
+      Electric Bill
+    </h1>
+
+    <div class="w-full flex justify-center">
+      <div class="h-full w-1/8 bg-gray-900 p-4 place-items-center">
+        <h1 class="text-2xl m-2 underline">Unit</h1>
+        <h3>up to 100</h3>
+        <h3>101 - 200</h3>
+        <h3>201 - 400</h3>
+        <h3>more than 400</h3>
+      </div>
+      <div class="h-full w-1/8 p-4 bg-gray-900 place-items-center">
+        <h1 class="text-2xl m-2 underline">Price</h1>
+        <p>
+          4/unit <br />
+          6/unit <br />
+          8/unit <br />
+          13/unit <br />
+        </p>
+      </div>
+    </div>
+    <div class=" text-gray-600 flex justify-center">
+      <h6>amount= ((unit-400)*13 + (unit-200)*8 + (unit-100)*6 + unit*4)</h6>
+    </div>
+
+    <div class="text-3xl p-4 m-2 place-items-center">
+      <h1 id="expence" class="m-3">Total unit Expences :</h1>
+      <h1 id="bill">Total Payable bills :</h1>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
